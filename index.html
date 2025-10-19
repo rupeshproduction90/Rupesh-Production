@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rupesh Production - Partnership Agreement</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+        .input-label-group input,
+        .input-label-group select {
+            width: 100%;
+        }
+
+        .message-box {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main Container -->
+    <div class="bg-white shadow-xl rounded-2xl w-full max-w-2xl overflow-hidden">
+        <div class="p-6 md:p-10">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2 text-center">Rupesh Production</h1>
+            <h2 class="text-xl font-medium text-gray-600 mb-8 text-center">Partnership Agreement</h2>
+
+            <form id="partnership-form" class="space-y-6">
+
+                <!-- Partner Details Section -->
+                <div class="border-b border-gray-200 pb-4">
+                    <h3 class="text-lg font-semibold text-gray-700 mb-4">Partner Details</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="input-label-group">
+                            <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                            <input type="text" id="name" name="name" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div class="input-label-group">
+                            <label for="fatherName" class="block text-sm font-medium text-gray-700">Father's Name</label>
+                            <input type="text" id="fatherName" name="fatherName" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div class="input-label-group">
+                            <label for="idCardNumber" class="block text-sm font-medium text-gray-700">ID Card Number</label>
+                            <input type="text" id="idCardNumber" name="idCardNumber" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div class="input-label-group">
+                            <label for="nationality" class="block text-sm font-medium text-gray-700">Nationality</label>
+                            <input type="text" id="nationality" name="nationality" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div class="input-label-group">
+                            <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Channel Details Section -->
+                <div class="border-b border-gray-200 pb-4">
+                    <h3 class="text-lg font-semibold text-gray-700 mb-4">Channel Details</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="input-label-group">
+                            <label for="channelName" class="block text-sm font-medium text-gray-700">Channel Name</label>
+                            <input type="text" id="channelName" name="channelName" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div class="input-label-group">
+                            <label for="channelUrl" class="block text-sm font-medium text-gray-700">Channel URL</label>
+                            <input type="text" id="channelUrl" name="channelUrl" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div class="input-label-group">
+                            <label for="joinDate" class="block text-sm font-medium text-gray-700">Join Date</label>
+                            <input type="date" id="joinDate" name="joinDate" required class="mt-1 block w-full px-3 py-2 bg-gray-50 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Terms of Partnership Section -->
+                <div class="border-b border-gray-200 pb-4">
+                    <h3 class="text-lg font-semibold text-gray-700 mb-4">Terms of Partnership</h3>
+                    <p class="text-sm text-gray-600 mb-2">
+                        <span class="font-medium">Copyright Management:</span> As per our partnership, Rupesh Production will handle all official copyright strikes to recover the channel.
+                    </p>
+                    <p class="text-sm text-gray-600 mb-2">
+                        <span class="font-medium">Revenue Share:</span> Rupesh Production will receive 40% of the total monthly revenue share from the channel.
+                    </p>
+                    <p class="text-sm text-gray-600 mt-2">
+                        <span class="font-medium">Monthly Payments:</span> Revenue will be shared with Rupesh Production every month.
+                    </p>
+                </div>
+
+                <div class="flex justify-center">
+                    <button type="submit" class="w-full md:w-auto px-6 py-3 bg-blue-600 text-white font-semibold rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-200">
+                        Submit
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Contact and Support Section -->
+        <div class="bg-gray-200 px-6 py-4 md:px-10 md:py-6 rounded-b-2xl">
+            <h3 class="text-md font-semibold text-gray-700 mb-2">Contact and Support</h3>
+            <p class="text-sm text-gray-600">
+                <span class="font-medium">Email:</span> rupeshprakash.yzo@gmail.com
+            </p>
+            <p class="text-sm text-gray-600 mt-1">
+                <span class="font-medium">For More Details:</span> <a href="https://rupesh-production-copyright.vercel.app/" class="text-blue-600 hover:underline" target="_blank">https://rupesh-production-copyright.vercel.app/</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Message Box -->
+    <div id="message-box" class="message-box hidden bg-blue-500 text-white p-4 rounded-lg shadow-lg">
+        Your email client is opening...
+    </div>
+
+    <script>
+        document.getElementById('partnership-form').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent default form submission
+
+            const form = event.target;
+            const formData = new FormData(form);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+
+            // Format the email body
+            const body = `
+Rupesh Production - Partnership Agreement
+
+Partner Details
+Name: ${data.name}
+Father's Name: ${data.fatherName}
+ID Card Number: ${data.idCardNumber}
+Nationality: ${data.nationality}
+Phone Number: ${data.phone}
+
+Channel Details
+Channel Name: ${data.channelName}
+Channel URL: ${data.channelUrl}
+Join Date: ${data.joinDate}
+
+Terms of Partnership
+Revenue Share: Rupesh Production will receive 40% of the total monthly revenue share from the channel.
+
+This information has been submitted via the online form.
+`;
+
+            // Create the mailto link (updated email)
+            const mailtoLink = `mailto:rupeshprakash.yzo@gmail.com?subject=${encodeURIComponent('Partnership Agreement Form Submission')}&body=${encodeURIComponent(body)}`;
+
+            // Show a temporary message to the user
+            const messageBox = document.getElementById('message-box');
+            messageBox.classList.remove('hidden');
+            setTimeout(() => {
+                messageBox.classList.add('hidden');
+            }, 3000);
+
+            // Open the user's email client
+            window.location.href = mailtoLink;
+        });
+    </script>
+</body>
+
+</html>
